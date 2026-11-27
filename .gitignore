@@ -1,0 +1,24 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Local data and models (created at run time)
+chroma_db/
+emotion_model_adapted/
+profiles/
+*.safetensors
+*.bin
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/
