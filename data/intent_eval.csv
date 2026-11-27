@@ -1,0 +1,61 @@
+text,label,source
+I am really in mood of hearing a story!,story,v1_handwritten
+Can you tell me a story before I go to bed?,story,v1_handwritten
+Tell me a fairytale which I've never heard.,story,v1_handwritten
+I want to tell my little sister a story but I don't know any!,story,v1_handwritten
+What is the shortest story you know?,story,v1_handwritten
+My mom always tells me the same tale. I want to hear a new one.,story,v1_handwritten
+Jerry did some really amazing magic tricks today. I wish I could too,advice,v1_handwritten
+I really don't know how to deal with my teammate. He doesn't do anything.,advice,v1_handwritten
+I wanna surprise Mom. How can I make her happy when she gets home?,advice,v1_handwritten
+"My teacher told me not to waste my time with video games, but how?!",advice,v1_handwritten
+Do you know how to do substractions?,advice,v1_handwritten
+What can I do to get A+ in my science class?,advice,v1_handwritten
+Is it mean to tell make fun of Ashley after what she said about me today?,advice,v1_handwritten
+Mr. Abrams is really cool. I wish all teacher were like him.,casual,v1_handwritten
+I'm really pissed at John. He made fun of me in front of the whole class.,clarify,v1_relabeled
+Today was fun. But tomorrow will be boring as hell.,casual,v1_handwritten
+What a lovely puppy!,casual,v1_handwritten
+Sometime Mom gets so annoying. Why can't I have a baby cat?,clarify,v1_relabeled
+I got a C in math. I let everyone down.,clarify,v1_relabeled
+I would love to watch the new Snow white movie!,casual,v1_handwritten
+My best friend didn't sit with me at lunch today.,clarify,new
+Nobody picked me for the soccer team.,clarify,new
+I failed my spelling test again.,clarify,new
+My parents were yelling at each other last night.,clarify,new
+Everyone has a phone except me.,clarify,new
+My dog is sick and the vet looked worried.,clarify,new
+The kids on the bus laughed at my shoes.,clarify,new
+I don't want to go to school tomorrow.,clarify,new
+My brother always gets more attention than me.,clarify,new
+I forgot my lines in the play and everyone saw.,clarify,new
+My teacher moved me away from my friends.,clarify,new
+We might have to move to another city.,clarify,new
+I'm the slowest runner in my class.,clarify,new
+My grandma has been in the hospital for a week.,clarify,new
+I broke my mom's vase and she doesn't know yet.,clarify,new
+I saw a double rainbow on the way home!,casual,new
+We're having pizza for dinner tonight.,casual,new
+My cat sleeps in the weirdest positions.,casual,new
+I learned to whistle today!,casual,new
+Do you like dinosaurs? My favorite is the triceratops.,casual,new
+It snowed a little bit this morning.,casual,new
+"My little sister said her first word, it was 'duck'.",casual,new
+"I'm reading a book about volcanoes, they're so cool.",casual,new
+"Guess what, we got a new goldfish!",casual,new
+I built a huge Lego castle this weekend.,casual,new
+How do I make friends at my new school?,advice,new
+Can you help me understand fractions?,advice,new
+What should I do when my brother takes my stuff?,advice,new
+How can I stop being nervous before tests?,advice,new
+I need help with my science project about plants.,advice,new
+How do I tell my friend she hurt my feelings?,advice,new
+Can you teach me how to tie my shoes faster?,advice,new
+What's a good way to remember my times tables?,advice,new
+Tell me a story about a dragon who is afraid of fire.,story,new
+"I can't sleep, can I have a bedtime story?",story,new
+Make up a story where I'm an astronaut.,story,new
+Do you know any stories about pirates?,story,new
+Story time please!,story,new
+Can you continue the story from yesterday?,story,new
+I want a funny story about a talking sandwich.,story,new

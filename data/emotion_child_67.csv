@@ -1,0 +1,68 @@
+text,label_id,label
+"Hey! Today feels like an adventure! We're planning something special for the weekend, and I can hardly wait!",0,excited
+Hey there! School announced a fun fair with games and treats. It's going to be a memorable day!,0,excited
+"Hey! Today felt like a treasure hunt. Found a hidden note from a friend, and it added a burst of energy!",0,excited
+Hey! Got invited to join the school play. Practicing lines with friends is making me really pumped!,0,excited
+"Hi! Grandma is visiting, and we're baking cookies together. The delicious smell is getting me all fired up!",0,excited
+Hey there! The new video game I've been waiting for is finally out. Excitement level: through the roof!,0,excited
+Hey! Found a box of old comics in the attic. Reading them all day is getting me really thrilled!,0,excited
+"Hey! Participated in a storytelling contest, and I won! The feeling of victory is so exhilarating!",0,excited
+"Hi! Visited the science museum, and the interactive exhibits were mind-blowing. So much enthusiasm!",0,excited
+"Hey! School was frustrating. Something happened, and it felt really unfair.",1,angry
+"Hi! Tried to share my idea in the group project, but nobody listened. It's making me pretty upset.",1,angry
+Hey there! Got blamed for a mess I didn't make. Feeling irritated because no one believed me.,1,angry
+"Hey! Asked for help, and my classmates laughed instead. It's annoying, and I'm kind of frustrated.",1,angry
+"Hey! Wanted to play a game with friends, but they excluded me. It's hurtful, and I'm feeling agitated.",1,angry
+Hi! Teacher gave extra homework for no reason. It's making me really frustrated and upset.,1,angry
+"Hey there! Tried to join a conversation, but they ignored me. Feeling left out and annoyed.",1,angry
+"Hey! Lost a game unfairly, and it's irritating me. Feeling a bit frustrated about it.",1,angry
+"Hey! Thought I was being helpful, but got scolded instead. It's making me angry and confused.",1,angry
+"Hi! Planned a surprise for a friend, and they didn't appreciate it. Feeling irritated and disappointed.",1,angry
+Hi! Received a letter from a friend with funny jokes. It brought so much joy to my day!,2,happy
+Hey there! Went on a nature hike and saw a beautiful sunset. Feeling content and happy!,2,happy
+Hey! Grandma made my favorite cookies. The smell and taste are pure happiness!,2,happy
+"Hey! Had a movie night with family, and it was filled with laughter. Happy vibes all around!",2,happy
+Hi! School had a surprise ice cream party. The unexpected joy made my day!,2,happy
+Hey there! Visited a petting zoo and got to hold a baby lamb. Feeling happy and fuzzy inside!,2,happy
+"Hey! Finished reading a great book, and the ending was so heartwarming. Happiness overload!",2,happy
+"Hey! Won a board game against older siblings. It's a small victory, but it brings me immense joy!",2,happy
+"Hi! Spent quality time with my pet, and the unconditional love is making me so happy!",2,happy
+Hey! Lost my favorite toy at the park. Feeling a bit down about it.,3,sad
+"Hey there! Didn't do well on the art project, and it's making me feel a bit gloomy.",3,sad
+"Hey! Missed the school field trip, and everyone came back with stories. Feeling left out and sad.",3,sad
+"Hey! Family movie night, and the film had a sad ending. Feeling a bit teary-eyed.",3,sad
+Hi! Lost a game against my brother. It's disappointing and making me feel a little sad.,3,sad
+"Hey there! Couldn't find my favorite book, and it's making me feel a bit down.",3,sad
+"Hey! Tried to make a new friend, but it didn't work out. Feeling sad and rejected.",3,sad
+Hey! The rain canceled our outdoor plans. Feeling a bit sad about the missed fun.,3,sad
+"Hi! Argument with a friend, and it's left me feeling a little sad and confused.",3,sad
+"Hey! Thought I was getting a new art set, but it turned out to be school supplies. A bit let down.",4,disappointed
+"Hi! Expected a delicious dinner, but it was a new recipe that I didn't enjoy. Disappointing.",4,disappointed
+"Hey there! Planned a day at the park, but it rained. Disappointed about the change of plans.",4,disappointed
+"Hey! Thought I'd get a higher score on the test, but it was lower than expected. Disappointing.",4,disappointed
+Hey! The library was closed when I went to borrow a book. Disappointed about missing out.,4,disappointed
+"Hi! Expected a letter from my pen pal, but it didn't arrive. A bit disappointed and sad.",4,disappointed
+"Hey there! Thought I'd get the role in the school play, but someone else got it. Disappointing news.",4,disappointed
+"Hey! Wanted to try a new dessert, but it didn't taste as good as I hoped. Disappointed.",4,disappointed
+"Hey! Thought I was getting a surprise, but it was just a regular visit. A bit disappointing.",4,disappointed
+"Hi! Expected a snow day, but school was still on. Disappointed about missing a day off.",4,disappointed
+Hey! Opened a gift and found tickets to my favorite band's concert. What a pleasant surprise!,5,surprised
+"Hi! Thought it was a regular day, but friends threw a surprise party. So unexpected and wonderful!",5,surprised
+Hey there! Found a secret note in my backpack. A surprise message from a friend!,5,surprised
+"Hey! Expected a regular dinner, but it turned out to be a favorite dish!",5,surprised
+Hey! Visited the library and found a book I've been wanting to read. A nice surprise!,5,surprised
+"Hi! Thought it was an ordinary school day, but the teacher announced no homework. !",5,surprised
+"Hey there! Opened a box, and it had a new board game. A great surprise for game night!",5,surprised
+"Hey! Expected a regular family dinner, but it turned into a picnic in the backyard. !",5,surprised
+"Hey! Thought my friend forgot my birthday, but they organized a surprise celebration. Completely caught off guard!",5,surprised
+"Hi! Found a hidden message in a book, and it turned out to be a treasure hunt from my siblings. !",5,surprised
+"Hey! Today was average, nothing too exciting or dull.",6,neutral
+"Hi! School was normal, with the usual classes and routines.",6,neutral
+"Hey there! A regular day, not much to talk about.",6,neutral
+"Hey! Played some games after school, nothing extraordinary.",6,neutral
+"Hey! Not much going on today, just the usual stuff.",6,neutral
+"Hi! Homework was okay, and the day was uneventful.",6,neutral
+"Hey there! Watched a movie. It was fine, nothing special.",6,neutral
+"Hey! Had a sandwich for lunch. It was okay, I guess.",6,neutral
+"Hey! Not feeling super chatty today, just a regular day.",6,neutral
+"Hi! Read a book. It was okay, not the best.",6,neutral

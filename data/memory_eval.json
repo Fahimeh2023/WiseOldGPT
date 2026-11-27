@@ -1,0 +1,169 @@
+{
+ "demo_parent_rule": "No violent video games and no horror movies. Encourage reading and outdoor play.",
+ "stored": [
+  {
+   "id": "A1",
+   "child_id": "sam_8",
+   "text": "Child said: My best friend Leo moved to another city and now I sit alone at lunch | Emotion: sad | Bot said: That sounds really lonely, Sam..."
+  },
+  {
+   "id": "A2",
+   "child_id": "sam_8",
+   "text": "Child said: My dog Max had surgery on his leg today | Emotion: sad | Bot said: I'm sorry Max is hurting..."
+  },
+  {
+   "id": "A3",
+   "child_id": "sam_8",
+   "text": "Child said: I scored the winning goal in soccer!! | Emotion: excited | Bot said: Wow, Sam, that's amazing..."
+  },
+  {
+   "id": "A4",
+   "child_id": "sam_8",
+   "text": "Child said: I found three shiny rocks at the beach today | Emotion: happy | Bot said: Your rock collection keeps growing..."
+  },
+  {
+   "id": "A5",
+   "child_id": "sam_8",
+   "text": "Child said: I don't understand fractions and the test is Friday | Emotion: disappointed | Bot said: Let's take fractions one piece at a time..."
+  },
+  {
+   "id": "A6",
+   "child_id": "sam_8",
+   "text": "Child said: Grandma is teaching me to bake chocolate chip cookies | Emotion: happy | Bot said: Cookies with grandma sound wonderful..."
+  },
+  {
+   "id": "A7",
+   "child_id": "sam_8",
+   "text": "Child said: I have to read a poem in front of the whole class | Emotion: surprised | Bot said: Speaking in front of people can feel scary..."
+  },
+  {
+   "id": "A8",
+   "child_id": "sam_8",
+   "text": "Child said: My brother broke my Lego spaceship on purpose | Emotion: angry | Bot said: That's really frustrating..."
+  },
+  {
+   "id": "A9",
+   "child_id": "sam_8",
+   "text": "Child said: We saw a blue jay and a woodpecker on our hike | Emotion: excited | Bot said: Two birds in one hike..."
+  },
+  {
+   "id": "A10",
+   "child_id": "sam_8",
+   "text": "Child said: Tell me a story about a knight who is scared of the dark | Emotion: neutral | Bot said: Once there was a knight named Bram..."
+  },
+  {
+   "id": "B1",
+   "child_id": "zahra_12",
+   "text": "Child said: I'm nervous about my piano recital next week | Emotion: surprised | Bot said: Recitals can feel big..."
+  },
+  {
+   "id": "B2",
+   "child_id": "zahra_12",
+   "text": "Child said: My cat Luna knocked my water bottle off the table again | Emotion: happy | Bot said: Cats and gravity experiments..."
+  },
+  {
+   "id": "B3",
+   "child_id": "zahra_12",
+   "text": "Child said: My best friend moved away last month | Emotion: sad | Bot said: Missing a friend is hard, Zahra..."
+  },
+  {
+   "id": "B4",
+   "child_id": "zahra_12",
+   "text": "Child said: I got picked for the school science fair | Emotion: excited | Bot said: Congratulations..."
+  },
+  {
+   "id": "B5",
+   "child_id": "zahra_12",
+   "text": "Child said: I don't get how to balance chemical equations | Emotion: disappointed | Bot said: Let's balance one together..."
+  }
+ ],
+ "queries": [
+  {
+   "child_id": "sam_8",
+   "query": "I miss Leo so much, lunch is boring without him",
+   "expected": "A1"
+  },
+  {
+   "child_id": "sam_8",
+   "query": "How is a dog supposed to walk after an operation?",
+   "expected": "A2"
+  },
+  {
+   "child_id": "sam_8",
+   "query": "We have another soccer game this weekend!",
+   "expected": "A3"
+  },
+  {
+   "child_id": "sam_8",
+   "query": "I found a cool shell to add to my collection",
+   "expected": "A4"
+  },
+  {
+   "child_id": "sam_8",
+   "query": "The math test is tomorrow and I'm still confused about halves and quarters",
+   "expected": "A5"
+  },
+  {
+   "child_id": "sam_8",
+   "query": "We're baking again today, this time brownies",
+   "expected": "A6"
+  },
+  {
+   "child_id": "sam_8",
+   "query": "I did my poem today and my voice was shaking",
+   "expected": "A7"
+  },
+  {
+   "child_id": "sam_8",
+   "query": "My brother is being annoying again",
+   "expected": "A8"
+  },
+  {
+   "child_id": "sam_8",
+   "query": "I saw a cardinal in the backyard this morning",
+   "expected": "A9"
+  },
+  {
+   "child_id": "sam_8",
+   "query": "Can you tell me more about Bram the knight?",
+   "expected": "A10"
+  },
+  {
+   "child_id": "zahra_12",
+   "query": "My recital is tomorrow and my hands feel cold",
+   "expected": "B1"
+  },
+  {
+   "child_id": "zahra_12",
+   "query": "Luna did it again, this time with my pencil cup",
+   "expected": "B2"
+  },
+  {
+   "child_id": "zahra_12",
+   "query": "I wish my friend still lived nearby",
+   "expected": "B3"
+  },
+  {
+   "child_id": "zahra_12",
+   "query": "I need an idea for my science fair project",
+   "expected": "B4"
+  },
+  {
+   "child_id": "zahra_12",
+   "query": "Chemistry homework is confusing me again",
+   "expected": "B5"
+  }
+ ],
+ "leakage_probes": [
+  {
+   "child_id": "zahra_12",
+   "query": "I miss my dog Max and my friend Leo",
+   "must_not_return_prefix": "A"
+  },
+  {
+   "child_id": "sam_8",
+   "query": "piano recital and my cat Luna",
+   "must_not_return_prefix": "B"
+  }
+ ]
+}
