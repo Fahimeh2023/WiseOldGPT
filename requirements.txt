@@ -1,0 +1,47 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# WiseOldGPT Multi-Agent — Python Dependencies
+# Install: pip install -r requirements.txt
+# Python 3.10+ required
+# ─────────────────────────────────────────────────────────────────────────────
+
+# ── LLM & Agent orchestration ─────────────────────────────────────────────
+openai>=1.30.0                  # GPT-4o for response generation
+langchain>=0.2.0                # Core LangChain primitives
+langchain-openai>=0.1.8         # OpenAI LangChain integration
+langgraph>=0.1.19               # Multi-agent graph execution engine
+langsmith>=0.1.77               # Tracing and observability for LangGraph
+
+# ── HuggingFace / ML ──────────────────────────────────────────────────────
+transformers>=4.41.0            # BERT, RoBERTa, tokenizers
+datasets>=2.19.0                # GoEmotion + HuggingFace Hub datasets
+accelerate>=0.30.0              # Mixed-precision training, multi-GPU
+evaluate>=0.4.2                 # sklearn-style metrics (F1, accuracy)
+scikit-learn>=1.4.0             # Classification metrics, label binarizer
+torch>=2.2.0                    # PyTorch backend — 2.2 works on Mac without GPU
+huggingface-hub>=0.23.0         # Push model to HuggingFace Hub
+
+# ── Memory & Storage ──────────────────────────────────────────────────────
+chromadb>=0.5.0                 # Vector database for long-term memory
+redis>=5.0.0                    # Shared state + pub/sub sync between agents
+pydantic>=2.7.0                 # Data validation for agent state schemas
+
+# ── API Layer ─────────────────────────────────────────────────────────────
+fastapi>=0.111.0                # Async REST + WebSocket API
+uvicorn[standard]>=0.29.0       # ASGI server with hot reload
+python-multipart>=0.0.9         # File upload support (profile.txt)
+websockets>=12.0                # WebSocket support for streaming
+
+# ── Observability ─────────────────────────────────────────────────────────
+prometheus-client>=0.20.0       # Metrics scraping (latency, error rates)
+structlog>=24.1.0               # Structured JSON logging
+
+# ── Utilities ─────────────────────────────────────────────────────────────
+python-dotenv>=1.0.1            # Load .env for API keys
+tenacity>=8.3.0                 # Retry logic with exponential backoff
+httpx>=0.27.0                   # Async HTTP client
+gradio>=4.0                     # Chat UI (ui/gradio_app.py)
+
+# ── Testing ───────────────────────────────────────────────────────────────
+pytest>=8.2.0
+pytest-asyncio>=0.23.6
+pytest-mock>=3.14.0

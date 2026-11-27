@@ -1,0 +1,72 @@
+# ═══════════════════════════════════════════════════════════════════════════════
+# WiseOldGPT Multi-Agent — Docker Compose
+# ═══════════════════════════════════════════════════════════════════════════════
+#
+# TO RUN:
+#   1. Install Docker Desktop
+#   2. cp .env.example .env   and add your OPENAI_API_KEY
+#   3. docker compose up --build
+#   4. Visit http://localhost:8000/docs for the API
+#
+# SERVICES:
+#   redis → session history, emotion trends and agent latency metrics
+#   api   → FastAPI backend running the LangGraph multi-agent pipeline
+# ═══════════════════════════════════════════════════════════════════════════════
+
+services:
+
+  # ── Redis ──────────────────────────────────────────────────────────────────
+  redis:
+    image: redis:7-alpine
+    container_name: wisegpt_redis
+    ports:
+      - "6379:6379"
+    command: >
+      redis-server
+      --appendonly yes
+      --appendfsync everysec
+      --maxmemory 256mb
+      --maxmemory-policy allkeys-lru
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+    restart: unless-stopped
+
+  # ── FastAPI Application ───────────────────────────────────────────────────
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: wisegpt_api
+    ports:
+      - "8000:8000"
+    environment:
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - REDIS_HOST=redis
+      - REDIS_PORT=6379
+      - EMOTION_MODEL_PATH=/app/emotion_model_adapted
+      - CHROMA_PERSIST_DIR=/app/chroma_db
+      - PROFILES_DIR=/app/profiles
+      - LANGCHAIN_TRACING_V2=${LANGCHAIN_TRACING_V2:-false}
+      - LANGCHAIN_API_KEY=${LANGCHAIN_API_KEY:-}
+      - LANGCHAIN_PROJECT=wisegpt-multiagent
+    volumes:
+      - ./emotion_model_adapted:/app/emotion_model_adapted:ro
+      - ./chroma_db:/app/chroma_db
+      - ./profiles:/app/profiles:ro
+    depends_on:
+      redis:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+    restart: unless-stopped
+
+volumes:
+  redis_data:
