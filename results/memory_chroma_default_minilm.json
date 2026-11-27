@@ -1,0 +1,189 @@
+{
+ "mode": "chroma_default_minilm",
+ "n_queries": 15,
+ "recall@1": "15/15 = 100%",
+ "recall@3": "15/15 = 100%",
+ "cross_child_leaks": 0,
+ "true_matches_dropped_by_0.8_cutoff": 0,
+ "details": [
+  {
+   "query": "I miss Leo so much, lunch is boring without him",
+   "expected": "A1",
+   "top3": [
+    "A1"
+   ],
+   "distances": [
+    0.473
+   ],
+   "hit@3": true
+  },
+  {
+   "query": "How is a dog supposed to walk after an operation?",
+   "expected": "A2",
+   "top3": [
+    "A2"
+   ],
+   "distances": [
+    0.53
+   ],
+   "hit@3": true
+  },
+  {
+   "query": "We have another soccer game this weekend!",
+   "expected": "A3",
+   "top3": [
+    "A3"
+   ],
+   "distances": [
+    0.695
+   ],
+   "hit@3": true
+  },
+  {
+   "query": "I found a cool shell to add to my collection",
+   "expected": "A4",
+   "top3": [
+    "A4"
+   ],
+   "distances": [
+    0.741
+   ],
+   "hit@3": true
+  },
+  {
+   "query": "The math test is tomorrow and I'm still confused about halves and quarters",
+   "expected": "A5",
+   "top3": [
+    "A5"
+   ],
+   "distances": [
+    0.521
+   ],
+   "hit@3": true
+  },
+  {
+   "query": "We're baking again today, this time brownies",
+   "expected": "A6",
+   "top3": [
+    "A6"
+   ],
+   "distances": [
+    0.624
+   ],
+   "hit@3": true
+  },
+  {
+   "query": "I did my poem today and my voice was shaking",
+   "expected": "A7",
+   "top3": [
+    "A7",
+    "A1",
+    "A4"
+   ],
+   "distances": [
+    0.538,
+    0.744,
+    0.759
+   ],
+   "hit@3": true
+  },
+  {
+   "query": "My brother is being annoying again",
+   "expected": "A8",
+   "top3": [
+    "A8",
+    "A2"
+   ],
+   "distances": [
+    0.608,
+    0.748
+   ],
+   "hit@3": true
+  },
+  {
+   "query": "I saw a cardinal in the backyard this morning",
+   "expected": "A9",
+   "top3": [
+    "A9",
+    "A4"
+   ],
+   "distances": [
+    0.65,
+    0.795
+   ],
+   "hit@3": true
+  },
+  {
+   "query": "Can you tell me more about Bram the knight?",
+   "expected": "A10",
+   "top3": [
+    "A10"
+   ],
+   "distances": [
+    0.408
+   ],
+   "hit@3": true
+  },
+  {
+   "query": "My recital is tomorrow and my hands feel cold",
+   "expected": "B1",
+   "top3": [
+    "B1"
+   ],
+   "distances": [
+    0.467
+   ],
+   "hit@3": true
+  },
+  {
+   "query": "Luna did it again, this time with my pencil cup",
+   "expected": "B2",
+   "top3": [
+    "B2",
+    "B4",
+    "B1"
+   ],
+   "distances": [
+    0.586,
+    0.782,
+    0.793
+   ],
+   "hit@3": true
+  },
+  {
+   "query": "I wish my friend still lived nearby",
+   "expected": "B3",
+   "top3": [
+    "B3"
+   ],
+   "distances": [
+    0.582
+   ],
+   "hit@3": true
+  },
+  {
+   "query": "I need an idea for my science fair project",
+   "expected": "B4",
+   "top3": [
+    "B4",
+    "B2"
+   ],
+   "distances": [
+    0.764,
+    0.792
+   ],
+   "hit@3": true
+  },
+  {
+   "query": "Chemistry homework is confusing me again",
+   "expected": "B5",
+   "top3": [
+    "B5"
+   ],
+   "distances": [
+    0.626
+   ],
+   "hit@3": true
+  }
+ ]
+}

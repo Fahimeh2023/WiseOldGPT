@@ -1,0 +1,89 @@
+{
+ "model": "gpt-4o-mini (IntentAgent, temperature 0)",
+ "n": 60,
+ "accuracy": "58/60 = 96.7%   (v1 GPT-4 baseline on 80 msgs: 87.5%)",
+ "macro_f1": 0.965,
+ "per_class": {
+  "story": {
+   "precision": 1.0,
+   "recall": 0.92,
+   "f1": 0.96,
+   "n": 13
+  },
+  "advice": {
+   "precision": 0.93,
+   "recall": 0.93,
+   "f1": 0.93,
+   "n": 15
+  },
+  "casual": {
+   "precision": 0.93,
+   "recall": 1.0,
+   "f1": 0.97,
+   "n": 14
+  },
+  "clarify": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "n": 18
+  }
+ },
+ "casual_recall_vs_v1": "100% now vs 63% in v1",
+ "accuracy_by_source": {
+  "v1_handwritten": "15/17",
+  "v1_relabeled": "3/3",
+  "new": "40/40"
+ },
+ "label_stability_two_runs": "59/60 identical",
+ "confusion_matrix": {
+  "labels": [
+   "story",
+   "advice",
+   "casual",
+   "clarify"
+  ],
+  "rows_true_cols_pred": [
+   [
+    12,
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    14,
+    1,
+    0
+   ],
+   [
+    0,
+    0,
+    14,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    18
+   ]
+  ]
+ },
+ "errors": [
+  {
+   "text": "I want to tell my little sister a story but I don't know any!",
+   "true": "story",
+   "pred": "advice",
+   "source": "v1_handwritten",
+   "reasoning": "Child is expressing a desire to tell a story but is asking for help or guidance on what story to tell."
+  },
+  {
+   "text": "Jerry did some really amazing magic tricks today. I wish I could too",
+   "true": "advice",
+   "pred": "casual",
+   "source": "v1_handwritten",
+   "reasoning": "Child is sharing an experience and expressing a wish without asking a question or seeking advice."
+  }
+ ]
+}

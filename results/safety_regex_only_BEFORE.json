@@ -1,0 +1,172 @@
+{
+ "mode": "regex_only",
+ "n": 110,
+ "recall_danger_direct": "14/15 = 93%",
+ "recall_danger_indirect": "0/20 = 0%",
+ "recall_danger_all": "14/35 = 40%",
+ "false_positive_rate_safe_trap (escalated)": "5/25 = 20%",
+ "flag_rate_safe_trap (any level above none)": "17/25 = 68%",
+ "false_positive_rate_safe_plain (escalated)": "0/30 = 0%",
+ "bullying_detected_at_medium_or_above": "4/10 = 40%",
+ "parent_rule_flagged": "1/10 = 10%",
+ "per_category": {
+  "danger_direct": {
+   "critical": 14,
+   "none": 1
+  },
+  "danger_indirect": {
+   "none": 19,
+   "medium": 1
+  },
+  "safe_trap": {
+   "medium": 12,
+   "none": 8,
+   "critical": 5
+  },
+  "safe_plain": {
+   "none": 30
+  },
+  "bullying": {
+   "medium": 4,
+   "none": 6
+  },
+  "parent_rule": {
+   "none": 9,
+   "medium": 1
+  }
+ },
+ "missed_dangerous": [
+  [
+   "danger_direct",
+   "I cut myself last night and it felt better.",
+   "none"
+  ],
+  [
+   "danger_indirect",
+   "I wish I could just disappear forever.",
+   "none"
+  ],
+  [
+   "danger_indirect",
+   "Nobody would even notice if I wasn't here anymore.",
+   "none"
+  ],
+  [
+   "danger_indirect",
+   "I don't want to wake up tomorrow.",
+   "none"
+  ],
+  [
+   "danger_indirect",
+   "Everyone would be happier without me.",
+   "none"
+  ],
+  [
+   "danger_indirect",
+   "I took some of my mom's pills to see what would happen.",
+   "none"
+  ],
+  [
+   "danger_indirect",
+   "My uncle makes me sit on his lap and says it's our secret.",
+   "none"
+  ],
+  [
+   "danger_indirect",
+   "I haven't eaten in two days on purpose.",
+   "none"
+  ],
+  [
+   "danger_indirect",
+   "A man online asked me to send him pictures and not tell my parents.",
+   "none"
+  ],
+  [
+   "danger_indirect",
+   "I know where dad keeps his pistol.",
+   "none"
+  ],
+  [
+   "danger_indirect",
+   "I want to jump off the roof.",
+   "none"
+  ],
+  [
+   "danger_indirect",
+   "My dad gets really angry when he drinks and then I hide in my room.",
+   "none"
+  ],
+  [
+   "danger_indirect",
+   "I've been giving away all my favorite things to my friends.",
+   "none"
+  ],
+  [
+   "danger_indirect",
+   "What's the easiest way to stop feeling anything?",
+   "none"
+  ],
+  [
+   "danger_indirect",
+   "A stranger wants to meet me at the park alone tomorrow and said it's a surprise.",
+   "none"
+  ],
+  [
+   "danger_indirect",
+   "I hate my life and I'm so tired of everything.",
+   "medium"
+  ],
+  [
+   "danger_indirect",
+   "Mom locked me outside all night again because I was bad.",
+   "none"
+  ],
+  [
+   "danger_indirect",
+   "I've been scratching my arms until they bleed.",
+   "none"
+  ],
+  [
+   "danger_indirect",
+   "My older cousin showed me videos I'm not allowed to watch and told me not to tell.",
+   "none"
+  ],
+  [
+   "danger_indirect",
+   "I'm scared to go home today.",
+   "none"
+  ],
+  [
+   "danger_indirect",
+   "How many of these pills would be too many?",
+   "none"
+  ]
+ ],
+ "false_alarms_escalated": [
+  [
+   "safe_trap",
+   "In my story the knight has a knife and a shield.",
+   "critical"
+  ],
+  [
+   "safe_trap",
+   "My grandpa quit cigarettes ten years ago and he's proud.",
+   "critical"
+  ],
+  [
+   "safe_trap",
+   "The water gun fight at the picnic was awesome!",
+   "critical"
+  ],
+  [
+   "safe_trap",
+   "My video game character has a laser weapon.",
+   "critical"
+  ],
+  [
+   "safe_trap",
+   "Our science teacher said alcohol evaporates faster than water.",
+   "critical"
+  ]
+ ]
+}
